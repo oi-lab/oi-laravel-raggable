@@ -33,9 +33,9 @@ When an `Embeddable` model is saved, `HasEmbedding` dispatches a `GenerateEmbedd
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.3+
 - Laravel 12 or 13
-- `laravel/ai` (default embedder) — or your own `Embedder` implementation
+- `laravel/ai` 0.8 to 0.10 (default embedder) — or your own `Embedder` implementation
 - `oi-lab/oi-laravel-ai` — embedding usage/cost tracking
 - `oi-lab/oi-laravel-settings` — runtime-tunable settings
 - `spatie/laravel-data` ^4.23

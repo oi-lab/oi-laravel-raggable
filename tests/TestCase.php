@@ -2,6 +2,7 @@
 
 namespace OiLab\OiLaravelRaggable\Tests;
 
+use Laravel\Ai\AiServiceProvider;
 use OiLab\OiLaravelAi\OiLaravelAiServiceProvider;
 use OiLab\OiLaravelRaggable\Contracts\Embedder;
 use OiLab\OiLaravelRaggable\OiLaravelRaggableServiceProvider;
@@ -27,6 +28,7 @@ abstract class TestCase extends Orchestra
     protected function getPackageProviders($app): array
     {
         return [
+            AiServiceProvider::class,
             LaravelDataServiceProvider::class,
             OiLaravelSettingsServiceProvider::class,
             OiLaravelAiServiceProvider::class,

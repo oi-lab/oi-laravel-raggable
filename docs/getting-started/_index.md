@@ -55,9 +55,9 @@ $document->similar(limit: 5); // Collection<Document> with ->similarity_distance
 
 ## Requirements
 
-- PHP 8.2+
-- Laravel 11, 12, or 13
-- An embedder (the `laravel/ai` default, or your own)
+- PHP 8.3+
+- Laravel 12 or 13
+- An embedder (the `laravel/ai` 0.8 to 0.10 default, or your own)
 
 ## Next steps
 

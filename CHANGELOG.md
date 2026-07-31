@@ -2,6 +2,21 @@
 
 All notable changes to `oi-lab/oi-laravel-raggable` will be documented in this file.
 
+## [1.2.0] - 2026-07-31
+
+### Changed
+
+- `laravel/ai` support moved from `^0.7|^0.8` to `^0.8|^0.9|^0.10`. The SDK surface the default embedder uses (`Embeddings::for()->generate()` and the `EmbeddingsResponse` shape) is unchanged across those releases, so no application code has to change.
+- `php` requirement raised from `^8.2` to `^8.3`. This is a correction rather than a dropped platform: `laravel/ai` has required PHP 8.3 since 0.6, so PHP 8.2 was never actually installable — and the CI matrix entry for it could never have passed.
+- Requires `oi-lab/oi-laravel-ai` `^1.2` (the release that carries the same `laravel/ai` range) and `oi-lab/oi-laravel-settings` `^1.0.4`.
+- Dev dependencies moved to Pest 5 (`^4.0|^5.0`) and Pint `^1.30`; Testbench narrowed to `^10.0|^11.0` (Testbench 9 targets Laravel 11, which this package does not support). The PHPUnit config now references the 13.2 schema.
+- CI matrix now runs PHP 8.3/8.4 and checks out with `actions/checkout@v5`.
+- Documentation: the requirements list said "Laravel 11, 12, or 13"; the package has required Laravel 12+ since 1.0.
+
+### Added
+
+- Feature coverage for `LaravelAiEmbedder`. The rest of the suite runs on a `FakeEmbedder`, so the real SDK integration was untested; these tests drive it through `Embeddings::fake()` and assert the returned vectors, provider/model metadata, and that an empty input list never reaches the SDK.
+
 ## [1.1.0] - 2026-07-06
 
 ### Added

@@ -20,23 +20,23 @@
         }
     ],
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "illuminate/bus": "^12.0|^13.0",
         "illuminate/console": "^12.0|^13.0",
         "illuminate/contracts": "^12.0|^13.0",
         "illuminate/database": "^12.0|^13.0",
         "illuminate/queue": "^12.0|^13.0",
         "illuminate/support": "^12.0|^13.0",
-        "laravel/ai": "^0.7|^0.8",
-        "oi-lab/oi-laravel-ai": "^1.0",
-        "oi-lab/oi-laravel-settings": "^1.0",
+        "laravel/ai": "^0.8|^0.9|^0.10",
+        "oi-lab/oi-laravel-ai": "^1.2",
+        "oi-lab/oi-laravel-settings": "^1.0.4",
         "spatie/laravel-data": "^4.23"
     },
     "require-dev": {
-        "laravel/pint": "^1.29",
-        "orchestra/testbench": "^9.0|^10.0|^11.0",
-        "pestphp/pest": "^3.0|^4.0",
-        "pestphp/pest-plugin-laravel": "^3.0|^4.0"
+        "laravel/pint": "^1.30",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^4.0|^5.0",
+        "pestphp/pest-plugin-laravel": "^4.0|^5.0"
     },
     "suggest": {
         "pgvector/pgvector": "Native Postgres pgvector storage with HNSW indexes for the 'pgvector' driver (recommended at scale)."
