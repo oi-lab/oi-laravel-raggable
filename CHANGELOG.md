@@ -2,6 +2,12 @@
 
 All notable changes to `oi-lab/oi-laravel-raggable` will be documented in this file.
 
+## [1.2.1] - 2026-12-14
+
+### Changed
+
+- `laravel/ai` support widened from `^0.8|^0.9|^0.10` to `^0.8|^0.9|^0.10|^0.11` (0.11.3 fixes the security advisory PKSA-q4kk-fdbg-szk2). The embeddings surface the default embedder uses is unchanged.
+
 ## [1.2.0] - 2026-07-31
 
 ### Changed
