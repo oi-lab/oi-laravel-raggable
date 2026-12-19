@@ -223,6 +223,9 @@ This package ships an AI assistant skill so AI coding assistants know how to use
 php artisan oi:skills oilab-laravel-raggable --project
 ```
 
+`oi:skills` comes from `oi-lab/oi-laravel-development`, which discovers the skill of
+every installed oi-lab package.
+
 ## Testing
 
 ```bash

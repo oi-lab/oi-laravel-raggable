@@ -6,7 +6,6 @@ use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Support\ServiceProvider;
 use OiLab\OiLaravelAi\Models\AiRequest;
 use OiLab\OiLaravelRaggable\Console\Commands\EmbedCommand;
-use OiLab\OiLaravelRaggable\Console\Commands\InstallAiSkillCommand;
 use OiLab\OiLaravelRaggable\Contracts\Embedder;
 use OiLab\OiLaravelRaggable\Contracts\SettingStore;
 use OiLab\OiLaravelRaggable\Contracts\UsageRecorder;
@@ -48,7 +47,6 @@ class OiLaravelRaggableServiceProvider extends ServiceProvider
         if ($this->app->runningInConsole()) {
             $this->commands([
                 EmbedCommand::class,
-                InstallAiSkillCommand::class,
             ]);
 
             $this->publishes([

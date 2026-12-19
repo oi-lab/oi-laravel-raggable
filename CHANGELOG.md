@@ -2,6 +2,16 @@
 
 All notable changes to `oi-lab/oi-laravel-raggable` will be documented in this file.
 
+## [1.3.0] - 2026-12-19
+
+### Removed
+
+- `php artisan oi:install-ai-skill` is gone. Many oi-lab packages declared a
+  command of that very name, and Laravel keeps only the last one registered:
+  in an application with several of them, the command installed another
+  package's skill. Install the skill with `php artisan oi:skills oilab-laravel-raggable --project`
+  from `oi-lab/oi-laravel-development`, which discovers every oi-lab skill.
+
 ## [1.2.1] - 2026-12-14
 
 ### Changed
